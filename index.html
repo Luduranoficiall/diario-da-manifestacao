@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'self'; form-action 'self'">
+<meta name="description" content="Registro pessoal de metas, frases próprias, próximas ações e ações realmente feitas.">
+<title>Diário da Manifestação | Luduranoficiall</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header>
+<p class="marca">Luduranoficiall</p>
+<h1>Diário da Manifestação</h1>
+<p>Eu criei este diário para você escrever o que quer construir e, principalmente, registrar as ações concretas que você faz no caminho.</p>
+<p class="preco"><strong>a partir de R$ 39,90</strong> <span>from US$ 8</span> <span>desde 7 €</span></p>
+<a class="botao" href="https://wa.me/5512996262600" target="_blank" rel="noopener noreferrer">Falar comigo no WhatsApp</a>
+</header>
+<main id="conteudo">
+<section class="aviso" aria-labelledby="titulo-aviso">
+<h2 id="titulo-aviso">Leia antes de usar</h2>
+<p>Este produto é somente um caderno de registro de metas e ações. Eu não prometo resultado, dinheiro, saúde, relacionamento nem qualquer efeito sobrenatural, e escrever aqui não faz uma meta acontecer por si só.</p>
+<p>O que este diário faz é simples e honesto: ele guarda, com as suas palavras, a meta, o motivo, a próxima ação e o que você realmente fez, para você enxergar o seu próprio andamento e ajustar o plano. Decisões de dinheiro, saúde e trabalho continuam pedindo informação confiável e, quando for o caso, profissional qualificado.</p>
+</section>
+<section aria-labelledby="titulo-resumo"><h2 id="titulo-resumo">Seu resumo</h2><div id="resumo" class="grade-resumo" aria-live="polite"></div></section>
+<section aria-labelledby="titulo-form">
+<h2 id="titulo-form">1. Registrar</h2>
+<form id="form">
+<input type="hidden" name="id">
+<label>Meta escrita por você<input name="meta" type="text" required maxlength="180" placeholder="Exemplo: juntar a reserva do curso"></label>
+<label>Área da vida<select name="area"><option>Trabalho</option><option>Dinheiro</option><option>Estudos</option><option>Casa</option><option>Relacionamentos</option><option>Lazer</option><option>Outra</option></select></label>
+<label>Data de início<input name="inicio" type="date" required></label>
+<label>Data alvo escolhida por você<input name="alvo" type="date"></label>
+<label class="larga">Por que isso importa para você<textarea name="motivo" maxlength="600" rows="2"></textarea></label>
+<label class="larga">Frase sua para reler<input name="frase" type="text" maxlength="240" placeholder="Escreva com as suas palavras"></label>
+<label class="larga">Próxima ação concreta<input name="proxima" type="text" maxlength="240" placeholder="Exemplo: separar 50 reais na sexta"></label>
+<label class="larga">Ações realmente feitas, uma por linha<textarea name="acoes" maxlength="3000" rows="5" placeholder="Uma ação por linha, com a data se quiser"></textarea></label>
+<label>Situação<select name="situacao"><option>Em andamento</option><option>Pausada</option><option>Concluída</option><option>Encerrada sem concluir</option></select></label>
+<label class="larga">Observações e ajustes do plano<textarea name="observacoes" maxlength="800" rows="3"></textarea></label>
+<div class="acoes larga"><button type="submit">Salvar registro</button><button type="button" id="cancelar" class="secundario">Limpar formulário</button></div>
+</form>
+<p id="erro" class="erro" role="alert"></p>
+</section>
+<section aria-labelledby="titulo-lista">
+<h2 id="titulo-lista">2. Seus registros</h2>
+<div class="acoes">
+<label>Buscar<input id="busca" type="search" placeholder="Digite uma palavra"></label>
+<button type="button" id="csv">Baixar CSV</button>
+<button type="button" id="imprimir" class="secundario">Imprimir ou salvar em PDF</button>
+</div>
+<p class="ajuda">O CSV e o PDF são arquivos sem senha, com as suas anotações em texto puro. Guarde em lugar privado e pense bem antes de compartilhar.</p>
+<div id="lista"></div>
+</section>
+<section aria-labelledby="titulo-dados">
+<h2 id="titulo-dados">Onde os dados ficam</h2>
+<p>Eu salvo tudo somente no localStorage deste navegador e deste aparelho, sem criptografia própria e sem enviar nada para servidor. Quem usa este aparelho desbloqueado pode abrir a página e ler os registros, então use a trava do aparelho. Se você limpar os dados do navegador, trocar de aparelho ou usar outro navegador, os registros não acompanham você.</p>
+<button type="button" id="apagar-tudo" class="perigo">Apagar todos os dados deste aparelho</button>
+</section>
+</main>
+<footer>
+<p>Luduranoficiall. CNPJ MEI 65.222.435/0001-26.</p>
+<p>Eu atendo 100% home office, por texto. <a href="https://wa.me/5512996262600" target="_blank" rel="noopener noreferrer">Chamar no WhatsApp</a>.</p>
+</footer>
+<script src="assets/core.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
